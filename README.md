@@ -1,0 +1,1 @@
+Portable disk[c] system (~6 MB core) using .gh scripts (boot1.gh, boot2.dll), relative paths, DOS fallback, Distro Shell/Termux integration, dual USB/local workflow, and no personal data—built for clean GitHub releases.
